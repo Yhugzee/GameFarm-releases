@@ -13,12 +13,12 @@ Ce dépôt contient uniquement la documentation et les téléchargements. Le cod
 
 Les exécutables sont actuellement non signés. Les fichiers `latest.yml` et `.blockmap` servent aux mises à jour ; `SHA256SUMS.txt` permet de vérifier les fichiers téléchargés.
 
-### Nouveautés préparées pour la version 0.1.1
+### Nouveautés de la version 0.1.1
 
 - Installation guidée du plugin coffres Bongo Cat directement depuis GameFarm.
 - Contrôle **Temps du jeu** en **x1**, **x2** ou **x3** pour Tap Tap Loot, avec installation guidée de son plugin.
 
-**Ces nouveautés ne sont pas incluses dans la v0.1.0 actuellement publiée.** Elles seront disponibles après publication d'une release compatible. Les instructions correspondantes ci-dessous nécessitent la v0.1.1 ou une version ultérieure.
+Ces fonctions nécessitent **GameFarm v0.1.1 ou une version ultérieure**. Vérifiez la version disponible dans [Releases](https://github.com/Yhugzee/GameFarm-releases/releases) avant de télécharger.
 
 ## Utilisation
 
