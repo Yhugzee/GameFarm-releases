@@ -31,7 +31,6 @@ Pour retirer GameFarm, utilisez **Paramètres Windows → Applications**. Retire
 ## Questions fréquentes
 
 - **Jeu introuvable ?** Vérifiez son installation dans Steam, puis utilisez **Choisir un dossier** si nécessaire. Une mise à jour du jeu peut nécessiter une mise à jour du plugin.
-- **Vous utilisiez l’ancien portable ?** Quittez-le et lancez le setup avec le même compte Windows pour conserver vos réglages. Si vous aviez activé le démarrage automatique, désactivez-le dans l’ancien exécutable avant de le remplacer.
 - **Avertissement Windows ?** Le setup est non signé. Téléchargez-le depuis la release officielle, vérifiez son empreinte dans [SHA256SUMS.txt](https://github.com/Yhugzee/GameFarm-releases/releases/latest/download/SHA256SUMS.txt) et gardez les protections Windows actives.
 
 ## Assistance et conditions d’utilisation
