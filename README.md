@@ -1,120 +1,84 @@
+<img src="images/logo-gamefarm.png" alt="Logo GameFarm" width="72">
+
 # GameFarm
 
-Compagnon Windows pour **Bongo Cat** et **Tap Tap Loot** : un gros bouton par jeu, trois vitesses et des mascottes animées. GameFarm communique localement avec les jeux, sans simuler de clavier ou de souris.
+[![Version stable](https://img.shields.io/github/v/release/Yhugzee/GameFarm-releases?label=version%20stable)](https://github.com/Yhugzee/GameFarm-releases/releases/latest)
+![Windows x64](https://img.shields.io/badge/Windows-x64-2675ba)
+[![Téléchargements des fichiers de release](https://img.shields.io/github/downloads/Yhugzee/GameFarm-releases/total?label=t%C3%A9l%C3%A9chargements)](https://github.com/Yhugzee/GameFarm-releases/releases)
 
-Ce dépôt contient uniquement la documentation et les téléchargements. Le code source reste privé et propriétaire.
+GameFarm est un compagnon Windows indépendant pour **Bongo Cat** et **Tap Tap Loot**. Réglez vos clics automatiques, gérez les plugins de chaque jeu et retrouvez vos réglages au prochain lancement.
 
-## Télécharger
+**[Télécharger GameFarm pour Windows x64](https://github.com/Yhugzee/GameFarm-releases/releases/latest)**
 
-**Windows 10/11 x64.** Les versions publiées sont disponibles dans [Releases](https://github.com/Yhugzee/GameFarm-releases/releases).
+Dans **Assets**, choisissez le fichier `GameFarm-<version>-setup.exe`.
 
-- **`GameFarm-<version>-setup.exe`** : installation avec assistant en français, choix du dossier, raccourcis et mises à jour intégrées.
-- **`GameFarm-<version>-portable.exe`** : utilisation sans installation, mises à jour manuelles. Les réglages sont conservés dans le profil Windows, comme pour l'édition installée.
+## Jeux et fonctionnalités
 
-Les exécutables sont actuellement non signés. Les fichiers `latest.yml` et `.blockmap` servent aux mises à jour ; `SHA256SUMS.txt` permet de vérifier les fichiers téléchargés.
+| Jeu sur Steam | Ce que vous pouvez faire avec GameFarm |
+| --- | --- |
+| [Bongo Cat](https://store.steampowered.com/app/3419430/Bongo_Cat/) | Régler la cadence des clics. Avec le plugin GameFarm Chests, ouvrir automatiquement les coffres d’objets et d’émojis au prix normal en points du jeu. |
+| [Tap Tap Loot](https://store.steampowered.com/app/3959890/Tap_Tap_Loot/) | Choisir un intervalle de clic ou le mode Turbo. Avec le plugin GameFarm Loot Time et une version compatible du jeu, régler séparément la vitesse du jeu et accéder au mode avancé. |
 
-### Nouveautés de la version 0.1.1
+GameFarm communique localement avec les jeux. Il dispose d’un bouton **Tout arrêter** et peut rester actif dans la zone de notification.
 
-- Installation guidée du plugin coffres Bongo Cat directement depuis GameFarm.
-- Contrôle **Temps du jeu** en **x1**, **x2** ou **x3** pour Tap Tap Loot, avec installation guidée de son plugin.
+## Installation
 
-Ces fonctions nécessitent **GameFarm v0.1.1 ou une version ultérieure**. Vérifiez la version disponible dans [Releases](https://github.com/Yhugzee/GameFarm-releases/releases) avant de télécharger.
+GameFarm 0.1.10 est distribué sous la forme d’un installateur pour **Windows 10 et 11 x64**. Installez le jeu souhaité avec Steam avant d’utiliser GameFarm.
+
+1. Téléchargez le setup depuis la dernière version stable et exécutez-le.
+2. Ouvrez GameFarm et sélectionnez **Bongo Cat** ou **Tap Tap Loot**.
+3. Si la fonction choisie nécessite un plugin, fermez le jeu et cliquez sur **Installer** dans son onglet. Relancez ensuite le jeu via Steam.
+4. Attendez la connexion, choisissez vos réglages, puis cliquez sur **Démarrer les clics**. Pour les coffres de Bongo Cat, cochez les catégories souhaitées.
 
 ## Utilisation
 
-1. Fermer les autres outils d'automatisation qui occupent les mêmes connexions.
-2. Lancer GameFarm, puis le jeu. Activer les intégrations du jeu si nécessaire ; si la connexion reste en attente, relancer le jeu après GameFarm.
-3. Sélectionner le jeu dans GameFarm, attendre **Connecté**, choisir une vitesse et cliquer sur **Démarrer l’auto clic**.
+![Tap Tap Loot dans GameFarm avec les réglages de cadence et de vitesse](images/gamefarm-tap-tap-loot.png)
 
-| Vitesse | Cadence configurée |
-| --- | --- |
-| Tranquille | 5 taps/s |
-| Normal | 50 taps/s |
-| Rapide | 500 taps/s |
-
-Chaque jeu dispose de son propre contrôle. La vitesse peut changer pendant une session. Les taps fonctionnent en continu, sans quota local, mais restent arrêtés au lancement et après une déconnexion : leur démarrage est manuel.
-
-**Masquer** ou Réduire conserve GameFarm actif dans la zone de notification, sans bouton dans la barre des tâches. Double-cliquer sur son icône restaure la fenêtre. **La croix quitte l'application.**
-
-### Démarrage et préférences
-
-Dans **Options de l’application** :
-
-- **Lancer avec Windows** ouvre GameFarm à la connexion Windows.
-- **Démarrer dans la zone de notification** permet un lancement masqué.
-- Pour le portable, conserver l'exécutable au même emplacement après activation du démarrage Windows.
-
-Les deux options sont désactivées par défaut. Les réglages sont enregistrés dans `%APPDATA%\GameFarm\preferences.json` et conservés à la désinstallation. Le lancement avec Windows ne démarre pas les taps automatiquement.
-
-## Coffres Bongo Cat
-
-L'ouverture automatique nécessite le plugin **GameFarm Chests**, installé dans le jeu. L'auto clic fonctionne indépendamment de ce plugin.
-
-### Installation guidée — à partir de la v0.1.1
-
-1. Fermer Bongo Cat.
-2. Dans son onglet GameFarm, choisir **Installer le plugin coffres**.
-3. Sélectionner le dossier contenant `BongoCat.exe`. Pour le retrouver : Steam → Propriétés du jeu → Fichiers installés → Parcourir.
-4. Relancer le jeu via Steam, puis cocher **Items** et/ou **Émojis**.
-
-L'installeur vérifie la compatibilité du jeu et refuse d'écraser un loader ou des mods existants. Il ne met pas à jour une installation de plugin déjà présente. La v0.1.0 ne contient pas le paquet du plugin ni ce bouton d'installation.
-
-### Ouverture et mémorisation
-
-Les cases **Items** et **Émojis** sont indépendantes. Les choix sont mémorisés même si le jeu est fermé, puis réappliqués à la réouverture de GameFarm ou à la reconnexion du plugin. Un coffre déjà disponible peut donc être ouvert dès la connexion.
-
-Les coffres sont ouverts lorsqu'ils sont disponibles et achetables, **au prix normal en points du jeu**. GameFarm doit rester lancé : le masquer laisse les ouvertures actives ; le quitter les coupe sans effacer les choix. Décocher une case ne désinstalle pas le plugin.
-
-## Temps du jeu Tap Tap Loot — à partir de la v0.1.1
-
-Le contrôle **Temps du jeu** propose **x1**, **x2** et **x3**, indépendamment de la cadence des taps.
-
-1. Fermer Tap Tap Loot.
-2. Dans son onglet GameFarm, choisir **Installer le plugin temps** et sélectionner le dossier contenant `TapTapLoot.exe` depuis les fichiers installés dans Steam.
-3. Relancer le jeu via Steam, attendre la connexion du plugin et choisir le multiplicateur.
-
-L'installation refuse les loaders ou mods existants et les fichiers de jeu incompatibles. Elle ne met pas à jour un plugin déjà installé.
-
-L'accélération agit sur le temps Unity, notamment les animations et les séquences utilisant ce temps. **Les délais en temps réel et les délais serveur restent inchangés ; les récompenses et drops Steam ne sont pas garantis ni multipliés par ce réglage.** Les pauses du jeu restent prioritaires.
-
-Chaque session commence à x1. **Tout arrêter**, la veille et la préparation d'une mise à jour demandent le retour au temps normal. Quitter GameFarm ou perdre la connexion rend aussi la main au jeu au prochain frame Unity ; une absence de signal de GameFarm pendant cinq secondes désactive l'accélération. Un jeu gelé applique ce retour lorsqu'il reprend ses frames. Arrêter seulement l'auto clic conserve le multiplicateur choisi.
-
-## Buffs Tap Tap Loot
-
-Déplier **Buffs de progression**, choisir **Activer le canal**, sélectionner les bonus et cliquer sur **Envoyer la sélection**.
-
-**Fermer Bongo Cat avant d'activer ce canal**, puis choisir **Libérer le canal** avant de relancer Bongo Cat : ils peuvent utiliser la même connexion. Les taps de Tap Tap Loot fonctionnent indépendamment.
-
-Une valeur **1** signifie **+100 %** ; **0** rétablit la valeur de base. Décocher un bonus n'annule pas une valeur déjà envoyée. **Tout remettre à zéro** envoie les dix valeurs à zéro : vérifier leur effet dans le jeu, car la réception n'est pas confirmée.
-
-## Tout arrêter
-
-Le bouton **Tout arrêter**, également accessible depuis le menu de la zone de notification :
-
-- arrête les taps des deux jeux ;
-- désactive les ouvertures de coffres et mémorise les deux cases décochées ;
-- demande le retour du temps de Tap Tap Loot à x1 dans les versions disposant de ce contrôle.
-
-**Les buffs déjà reçus ne sont pas annulés**, y compris en quittant GameFarm. Utiliser **Tout remettre à zéro** dans les buffs pour envoyer leur remise à zéro. Le bouton **Arrêter l’auto clic** de chaque jeu arrête uniquement ses taps.
+- **Clics automatiques** — Les clics démarrent sur demande. Ils s’arrêtent à la déconnexion. Le jeu peut encore traiter les derniers clics reçus.
+- **Vitesse du jeu** — Dans Tap Tap Loot, choisissez de **x1** à **x10** selon les réglages disponibles. Les délais réels et les délais imposés par les serveurs restent les mêmes.
+- **Mode avancé** — Cliquez sept fois sur le numéro de version pour afficher **Combat**, **Progression** et **Clics et ressources**. Sept nouveaux clics arrêtent les effets temporaires de ce panneau et le masquent. Le jeu peut conserver les gains qu’il a déjà sauvegardés.
+- **Plugins** — GameFarm ajoute au dossier du jeu son plugin et les composants de chargement dont il a besoin. L’opération se fait sur demande, jeu fermé. Si des fichiers manquent dans une installation GameFarm reconnue, le bouton **Réparer** les restaure.
 
 ## Mises à jour
 
-L'édition installée via le setup vérifie les nouvelles versions au lancement puis toutes les six heures. Une vérification manuelle est disponible dans **Options de l’application**.
+GameFarm vérifie les nouvelles versions au démarrage. Vous pouvez aussi lancer **Vérifier les mises à jour** depuis **Options**. Pour une nouvelle version, choisissez **Mettre à jour**, puis confirmez **Installer et redémarrer** une fois le téléchargement terminé. Vos réglages sont conservés.
 
-Une nouvelle version stable affiche une notification Windows et une bannière dans GameFarm. Si les notifications sont bloquées, la bannière reste disponible.
+Les mises à jour des plugins se gèrent depuis l’onglet du jeu, après sa fermeture.
 
-1. Choisir **Télécharger la mise à jour**.
-2. Attendre la fin du téléchargement et de ses vérifications.
-3. Choisir **Installer et redémarrer**.
+## Désinstallation
 
-Le téléchargement et l'installation nécessitent votre action. Quitter GameFarm ne lance pas une installation en attente. L'installation arrête les automatismes, conserve les choix de coffres et sauvegarde les réglages.
+**Plugins.** Fermez le jeu, ouvrez son onglet et choisissez **Désinstaller…**, puis confirmez. GameFarm retire les fichiers du plugin qu’il identifie. Si BepInEx était déjà présent ou sert à d’autres mods, GameFarm vous prévient avant de conserver le chargeur et les fichiers partagés. Le résultat indique les fichiers GameFarm qui n’ont pas pu être retirés.
 
-Installer une première fois le setup compatible est nécessaire pour recevoir les versions suivantes. Le portable reste en téléchargement manuel. Les mises à jour de GameFarm **ne mettent pas à jour les plugins déjà installés dans les jeux**, ni les jeux eux-mêmes.
+**Application.** Si vous souhaitez aussi retirer les plugins, commencez par les désinstaller dans GameFarm. Quittez ensuite l’application et désinstallez GameFarm depuis **Paramètres Windows → Applications → Applications installées**. Les préférences du profil Windows restent disponibles pour une prochaine installation.
 
-## Assistance et limites
+## Questions fréquentes
 
-Signaler les problèmes dans les [Issues](https://github.com/Yhugzee/GameFarm-releases/issues), en précisant la version de GameFarm, l'édition utilisée (setup ou portable), le jeu et les étapes pour reproduire le problème. Ne pas joindre de données personnelles ni de sauvegardes.
+**Quels jeux sont compatibles ?** Les versions Steam de Bongo Cat et de Tap Tap Loot. Une mise à jour du jeu peut nécessiter une mise à jour du plugin.
 
-Les cadences indiquées sont celles configurées par GameFarm : les connexions ne confirment pas les points réellement crédités par le jeu ou Steam. GameFarm ne contourne pas les limites internes des jeux. Une ouverture de coffre déjà demandée ne peut pas être annulée. La compatibilité des plugins peut nécessiter une adaptation après une mise à jour du jeu.
+**Pourquoi mon jeu n’est-il pas détecté ?** Vérifiez son installation dans Steam. Si besoin, cliquez sur **Choisir un dossier** et indiquez le dossier ouvert par **Steam → Propriétés du jeu → Fichiers installés → Parcourir**.
 
-Les marques des jeux appartiennent à leurs titulaires. Aucune affiliation n'est revendiquée. Les composants tiers conservent leurs licences et notices.
+**Comment mettre GameFarm à jour ?** Ouvrez **Options** et cliquez sur **Vérifier les mises à jour**. La vérification se fait aussi automatiquement au lancement.
+
+**Comment désinstaller un plugin ?** Fermez le jeu et choisissez **Désinstaller…** dans son onglet. Lisez le bilan après confirmation.
+
+**La version portable existe-t-elle encore ?** Les nouvelles versions sont distribuées avec un installateur Windows x64. Si vous utilisiez l’ancien exécutable autonome, désactivez son démarrage avec Windows et quittez-le avant de lancer le setup. Utilisez le même compte Windows pour retrouver vos réglages.
+
+**Pourquoi Windows peut-il afficher un avertissement ?** L’installateur actuel ne possède pas de signature numérique. Téléchargez-le depuis la release officielle et vérifiez son empreinte dans [SHA256SUMS.txt](https://github.com/Yhugzee/GameFarm-releases/releases/latest/download/SHA256SUMS.txt). Gardez les protections Windows actives. [À propos de Microsoft Defender SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+
+## Assistance et utilisation responsable
+
+Signalez les problèmes dans les [Issues GitHub](https://github.com/Yhugzee/GameFarm-releases/issues). Indiquez la version de GameFarm, le jeu, le résultat attendu et les étapes pour reproduire le problème. Retirez les données personnelles des captures et des journaux avant de les joindre.
+
+Utilisez GameFarm uniquement dans un contexte où ces fonctions sont autorisées. Les conditions de Steam interdisent notamment l’automatisation destinée à obtenir des récompenses ou à progresser sans intervention réelle du joueur. Vérifiez aussi les règles du jeu et de la session. [Accord de souscription Steam](https://store.steampowered.com/subscriber_agreement/?l=french)
+
+Les réglages de cadence et de vitesse ne garantissent ni la progression, ni les points, ni les récompenses Steam. GameFarm est un projet indépendant, sans affiliation avec Steam, les studios des jeux ou Wand.
+
+## Crédits et licences
+
+**Développé par Yhugzee**
+
+© 2026 YHGZ — Tous droits réservés pour les composants originaux de GameFarm.
+
+- Les licences d’Electron et de Chromium sont fournies avec GameFarm. Les dépendances JavaScript gardent leurs propres licences.
+- Les plugins distribuent BepInEx, HarmonyX, MonoMod et Mono.Cecil sous licence MIT, ainsi que UnityDoorstop sous LGPL 2.1. Les bibliothèques Mono conservent leurs notices et licences respectives.
+- Les licences, notices et sources de UnityDoorstop sont incluses dans les dossiers `legal` des plugins. Les marques citées appartiennent à leurs titulaires.
