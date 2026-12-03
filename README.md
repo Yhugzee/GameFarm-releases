@@ -41,8 +41,12 @@ Utilisez ces fonctions uniquement lorsque les règles du jeu, de la session et d
 
 ## Crédits et licences
 
-**Développé par Yhugzee**
+**Développé par [Yhugzee](https://github.com/Yhugzee)**
 
-© 2026 YHGZ — Tous droits réservés pour les composants originaux de GameFarm.
+D'après une idée originale de Nabicam
+
+© 2026 YHGZ — Tous droits réservés.
+
+Le copyright concerne les composants originaux de GameFarm.
 
 Les licences d’Electron et de Chromium sont fournies avec GameFarm. BepInEx, HarmonyX, MonoMod et Mono.Cecil sont sous licence MIT, UnityDoorstop sous LGPL 2.1. Les notices et sources de UnityDoorstop figurent dans les dossiers `legal` des plugins, avec les licences et notices Mono. Les composants tiers gardent leurs propres licences et les marques restent la propriété de leurs titulaires.
